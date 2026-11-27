@@ -1,1 +1,3 @@
-# Js-for-beginner
+# J.s-for-beginners
+# Contact
+HaRINDABAGABO Etienne
